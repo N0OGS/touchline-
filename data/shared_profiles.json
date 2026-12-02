@@ -1,0 +1,1301 @@
+[
+  {
+    "id": "profile_cdbs_touchline",
+    "shareCode": "TL-8492",
+    "name": "CDBS Coaching Staff",
+    "club": "CDBS",
+    "team": "CDBS",
+    "createdAt": "2026-10-01T08:00:00Z",
+    "updatedAt": "2026-11-18T15:59:09.735Z",
+    "version": 124,
+    "staff": [
+      {
+        "id": "staff_macatangay",
+        "name": "Joseph Macatangay",
+        "role": "Lead Academy Coach",
+        "email": "j.macatangay@touchlinecoach.app",
+        "isOwner": true,
+        "avatarInitials": "JM",
+        "joinedAt": "2026-10-01T08:00:00Z",
+        "lastActiveAt": "2026-11-18T15:59:09.374Z",
+        "isOnline": true
+      },
+      {
+        "id": "staff_nunag",
+        "name": "Oliver Nunag",
+        "role": "Assistant Coach",
+        "email": "o.nunag@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "ON",
+        "joinedAt": "2026-10-05T09:00:00Z",
+        "lastActiveAt": "2026-11-18T15:59:09.374Z",
+        "isOnline": true
+      },
+      {
+        "id": "staff_regaspi",
+        "name": "Raj Regaspi",
+        "role": "Fitness & Conditioning Trainer",
+        "email": "r.regaspi@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "RR",
+        "joinedAt": "2026-10-10T10:00:00Z",
+        "lastActiveAt": "2026-11-18T15:59:09.374Z",
+        "isOnline": true
+      },
+      {
+        "id": "staff_coach_joseph_macatangay_cdbs_inst_mwj04r2p_hslxb",
+        "name": "Oliver",
+        "role": "Lead Academy Coach",
+        "email": "j.macatangay@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "O",
+        "joinedAt": "2026-11-16T08:28:43.967Z",
+        "lastActiveAt": "2026-11-16T08:28:43.967Z",
+        "isOnline": true,
+        "coachId": "coach_joseph_macatangay_cdbs",
+        "instanceId": "inst_mwj04r2p_hslxb"
+      },
+      {
+        "id": "staff_coach_joseph_macatangay_cdbs_inst_mwj07xoe_xbmui",
+        "name": "Obiler",
+        "role": "Lead Academy Coach",
+        "email": "j.macatangay@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "O",
+        "joinedAt": "2026-11-16T08:31:36.328Z",
+        "lastActiveAt": "2026-11-16T09:15:04.261Z",
+        "isOnline": true,
+        "coachId": "coach_joseph_macatangay_cdbs",
+        "instanceId": "inst_mwj07xoe_xbmui"
+      }
+    ],
+    "activityFeed": [
+      {
+        "id": "act_seed_1",
+        "staffId": "staff_macatangay",
+        "staffName": "Joseph Macatangay",
+        "staffRole": "Lead Academy Coach",
+        "action": "Initialized CDBS 28-player squad roster & coaching staff",
+        "timestamp": "2026-11-18T14:59:09.375Z",
+        "entityType": "player"
+      }
+    ],
+    "messages": [],
+    "players": [
+      {
+        "id": "ply_1",
+        "name": "Zsigmund",
+        "shirtNumber": 1,
+        "team": "CDBS",
+        "position": "GK",
+        "isInjured": false,
+        "isArchived": true,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_2",
+        "name": "Jonathan Soliman",
+        "shirtNumber": 2,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_3",
+        "name": "Gabriel Grajo",
+        "shirtNumber": 3,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_4",
+        "name": "Boaz Marzan",
+        "shirtNumber": 4,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_5",
+        "name": "Calix Nuñez",
+        "shirtNumber": 5,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_6",
+        "name": "Gerris Elbo",
+        "shirtNumber": 6,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_7",
+        "name": "Liam Escaño",
+        "shirtNumber": 7,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_8",
+        "name": "Nathan Ayon-Ayon",
+        "shirtNumber": 9,
+        "team": "CDBS",
+        "position": "ST",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_9",
+        "name": "Eurwyn Tagum",
+        "shirtNumber": 10,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_10",
+        "name": "Noah Non",
+        "shirtNumber": 11,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_11",
+        "name": "Marcus Asinas",
+        "shirtNumber": 12,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_12",
+        "name": "Ezekiel Ipac",
+        "shirtNumber": 13,
+        "team": "CDBS",
+        "position": "ST",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_13",
+        "name": "Kalvine O'coner",
+        "shirtNumber": 14,
+        "team": "CDBS",
+        "position": "GK",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_14",
+        "name": "Renz Cerdena",
+        "shirtNumber": 19,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_15",
+        "name": "Elkan Cacayuran",
+        "shirtNumber": 20,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_16",
+        "name": "Josh Cipres",
+        "shirtNumber": 21,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_17",
+        "name": "Jacob Leyco",
+        "shirtNumber": 22,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_18",
+        "name": "Gavin Salting",
+        "shirtNumber": 23,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_19",
+        "name": "Gavin Manguiat",
+        "shirtNumber": 24,
+        "team": "CDBS",
+        "position": "ST",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_20",
+        "name": "Rylie Quinñones",
+        "shirtNumber": 26,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_21",
+        "name": "Kian Cordova",
+        "shirtNumber": 30,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_22",
+        "name": "Johann Cordova",
+        "shirtNumber": 31,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_23",
+        "name": "Andre Fernandez",
+        "shirtNumber": 32,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_24",
+        "name": "Grayson Salting",
+        "shirtNumber": 34,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_25",
+        "name": "Matthew Fuentes",
+        "shirtNumber": 35,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_26",
+        "name": "Jayden Rivera",
+        "shirtNumber": 51,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_27",
+        "name": "Xavi Serrano",
+        "shirtNumber": 67,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_28",
+        "name": "Rowan Limin",
+        "shirtNumber": 99,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "ses_demo_1",
+        "date": "2026-11-04",
+        "title": "Speed & Endurance Baseline",
+        "team": "CDBS",
+        "type": "Testing",
+        "baseVersion": 1,
+        "updatedAt": "2026-11-04T10:00:00.000Z",
+        "attendance": {},
+        "results": [
+          {
+            "id": "r1",
+            "playerId": "ply_27",
+            "activityId": "act_curve_20m",
+            "result": 5.76,
+            "unit": "seconds"
+          },
+          {
+            "id": "r2",
+            "playerId": "ply_9",
+            "activityId": "act_curve_20m",
+            "result": 5.84,
+            "unit": "seconds"
+          },
+          {
+            "id": "r3",
+            "playerId": "ply_22",
+            "activityId": "act_curve_20m",
+            "result": 5.97,
+            "unit": "seconds"
+          },
+          {
+            "id": "r4",
+            "playerId": "ply_21",
+            "activityId": "act_curve_20m",
+            "result": 6,
+            "unit": "seconds"
+          },
+          {
+            "id": "r5",
+            "playerId": "ply_28",
+            "activityId": "act_curve_20m",
+            "result": 6.02,
+            "unit": "seconds"
+          },
+          {
+            "id": "r6",
+            "playerId": "ply_8",
+            "activityId": "act_curve_20m",
+            "result": 6.18,
+            "unit": "seconds"
+          },
+          {
+            "id": "b1",
+            "playerId": "ply_9",
+            "activityId": "act_beep_test",
+            "result": 903,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b2",
+            "playerId": "ply_27",
+            "activityId": "act_beep_test",
+            "result": 901,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b3",
+            "playerId": "ply_22",
+            "activityId": "act_beep_test",
+            "result": 807,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b4",
+            "playerId": "ply_21",
+            "activityId": "act_beep_test",
+            "result": 805,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b5",
+            "playerId": "ply_28",
+            "activityId": "act_beep_test",
+            "result": 802,
+            "unit": "level-shuttle"
+          }
+        ]
+      },
+      {
+        "id": "ses_demo_2",
+        "date": "2026-11-11",
+        "title": "Week 2 Benchmark",
+        "team": "CDBS",
+        "type": "Testing",
+        "baseVersion": 1,
+        "updatedAt": "2026-11-11T10:00:00.000Z",
+        "attendance": {},
+        "results": [
+          {
+            "id": "r21",
+            "playerId": "ply_27",
+            "activityId": "act_curve_20m",
+            "result": 5.69,
+            "unit": "seconds"
+          },
+          {
+            "id": "r22",
+            "playerId": "ply_9",
+            "activityId": "act_curve_20m",
+            "result": 5.8,
+            "unit": "seconds"
+          },
+          {
+            "id": "r23",
+            "playerId": "ply_22",
+            "activityId": "act_curve_20m",
+            "result": 5.91,
+            "unit": "seconds"
+          },
+          {
+            "id": "r24",
+            "playerId": "ply_21",
+            "activityId": "act_curve_20m",
+            "result": 5.95,
+            "unit": "seconds"
+          },
+          {
+            "id": "r25",
+            "playerId": "ply_28",
+            "activityId": "act_curve_20m",
+            "result": 6.04,
+            "unit": "seconds"
+          },
+          {
+            "id": "r26",
+            "playerId": "ply_8",
+            "activityId": "act_curve_20m",
+            "result": 6.12,
+            "unit": "seconds"
+          },
+          {
+            "id": "b21",
+            "playerId": "ply_9",
+            "activityId": "act_beep_test",
+            "result": 1002,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b22",
+            "playerId": "ply_27",
+            "activityId": "act_beep_test",
+            "result": 907,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b23",
+            "playerId": "ply_22",
+            "activityId": "act_beep_test",
+            "result": 904,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b24",
+            "playerId": "ply_21",
+            "activityId": "act_beep_test",
+            "result": 809,
+            "unit": "level-shuttle"
+          },
+          {
+            "id": "b25",
+            "playerId": "ply_28",
+            "activityId": "act_beep_test",
+            "result": 805,
+            "unit": "level-shuttle"
+          }
+        ]
+      }
+    ],
+    "activities": [
+      {
+        "id": "act_curve_20m",
+        "name": "Curve 20m",
+        "category": "Speed & Agility",
+        "unit": "seconds",
+        "winningRule": "lower_is_better",
+        "description": "20m curved sprint timing",
+        "benchmarks": {
+          "CDBS": {
+            "All Positions": 6
+          }
+        }
+      },
+      {
+        "id": "act_beep_test",
+        "name": "20m Beep Test",
+        "category": "Endurance & Yo-Yo",
+        "unit": "level-shuttle",
+        "winningRule": "higher_is_better",
+        "description": "20m multistage fitness beep test",
+        "benchmarks": {
+          "CDBS": {
+            "All Positions": 900
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "profile_coach_joseph_macatangay_cdbs",
+    "shareCode": "TL-8492",
+    "name": "CDBS CDBS Staff",
+    "club": "CDBS",
+    "team": "CDBS",
+    "createdAt": "2026-11-14T14:14:07.180Z",
+    "updatedAt": "2026-11-16T09:22:55.899Z",
+    "version": 32,
+    "staff": [
+      {
+        "id": "staff_macatangay",
+        "name": "Joseph Macatangay",
+        "role": "Lead Academy Coach",
+        "email": "j.macatangay@touchlinecoach.app",
+        "isOwner": true,
+        "avatarInitials": "JM",
+        "joinedAt": "2026-10-01T08:00:00Z",
+        "lastActiveAt": "2026-11-16T09:22:26.354Z",
+        "isOnline": true
+      },
+      {
+        "id": "staff_nunag",
+        "name": "Oliver Nunag",
+        "role": "Assistant Coach",
+        "email": "o.nunag@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "ON",
+        "joinedAt": "2026-10-05T09:00:00Z",
+        "lastActiveAt": "2026-11-16T09:22:26.357Z",
+        "isOnline": true
+      },
+      {
+        "id": "staff_regaspi",
+        "name": "Raj Regaspi",
+        "role": "Fitness & Conditioning Trainer",
+        "email": "r.regaspi@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "RR",
+        "joinedAt": "2026-10-10T10:00:00Z",
+        "lastActiveAt": "2026-11-16T09:22:26.357Z",
+        "isOnline": true
+      },
+      {
+        "id": "staff_coach_joseph_macatangay_cdbs_inst_mwj04r2p_hslxb",
+        "name": "Oliver",
+        "role": "Lead Academy Coach",
+        "email": "j.macatangay@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "O",
+        "joinedAt": "2026-11-16T08:28:43.967Z",
+        "lastActiveAt": "2026-11-16T08:28:43.967Z",
+        "isOnline": true,
+        "coachId": "coach_joseph_macatangay_cdbs",
+        "instanceId": "inst_mwj04r2p_hslxb"
+      },
+      {
+        "id": "staff_coach_joseph_macatangay_cdbs_inst_mwj07xoe_xbmui",
+        "name": "Obiler",
+        "role": "Lead Academy Coach",
+        "email": "j.macatangay@touchlinecoach.app",
+        "isOwner": false,
+        "avatarInitials": "O",
+        "joinedAt": "2026-11-16T08:31:36.328Z",
+        "lastActiveAt": "2026-11-16T09:15:04.261Z",
+        "isOnline": true,
+        "coachId": "coach_joseph_macatangay_cdbs",
+        "instanceId": "inst_mwj07xoe_xbmui"
+      }
+    ],
+    "activityFeed": [
+      {
+        "id": "act_1794665708313",
+        "staffId": "staff_coach_joseph_macatangay_cdbs",
+        "staffName": "Joseph Macatangay",
+        "staffRole": "Lead Academy Coach",
+        "action": "Synchronized coach squad database (28 players)",
+        "timestamp": "2026-11-14T14:15:08.313Z",
+        "entityType": "staff"
+      }
+    ],
+    "players": [
+      {
+        "id": "ply_1",
+        "name": "Zsigmund",
+        "shirtNumber": 1,
+        "team": "CDBS",
+        "position": "GK",
+        "isInjured": false,
+        "isArchived": true,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_2",
+        "name": "Jonathan Soliman",
+        "shirtNumber": 2,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_3",
+        "name": "Gabriel Grajo",
+        "shirtNumber": 3,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_4",
+        "name": "Boaz Marzan",
+        "shirtNumber": 4,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_5",
+        "name": "Calix Nuñez",
+        "shirtNumber": 5,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_6",
+        "name": "Gerris Elbo",
+        "shirtNumber": 6,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_7",
+        "name": "Liam Escaño",
+        "shirtNumber": 7,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_8",
+        "name": "Nathan Ayon-Ayon",
+        "shirtNumber": 9,
+        "team": "CDBS",
+        "position": "ST",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_9",
+        "name": "Eurwyn Tagum",
+        "shirtNumber": 10,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_10",
+        "name": "Noah Non",
+        "shirtNumber": 11,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_11",
+        "name": "Marcus Asinas",
+        "shirtNumber": 12,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_12",
+        "name": "Ezekiel Ipac",
+        "shirtNumber": 13,
+        "team": "CDBS",
+        "position": "ST",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_13",
+        "name": "Kalvine O'coner",
+        "shirtNumber": 14,
+        "team": "CDBS",
+        "position": "GK",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_14",
+        "name": "Renz Cerdena",
+        "shirtNumber": 19,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_15",
+        "name": "Elkan Cacayuran",
+        "shirtNumber": 20,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_16",
+        "name": "Josh Cipres",
+        "shirtNumber": 21,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_17",
+        "name": "Jacob Leyco",
+        "shirtNumber": 22,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_18",
+        "name": "Gavin Salting",
+        "shirtNumber": 23,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_19",
+        "name": "Gavin Manguiat",
+        "shirtNumber": 24,
+        "team": "CDBS",
+        "position": "ST",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_20",
+        "name": "Rylie Quinñones",
+        "shirtNumber": 26,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_21",
+        "name": "Kian Cordova",
+        "shirtNumber": 30,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_22",
+        "name": "Johann Cordova",
+        "shirtNumber": 31,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_23",
+        "name": "Andre Fernandez",
+        "shirtNumber": 32,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_24",
+        "name": "Grayson Salting",
+        "shirtNumber": 34,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_25",
+        "name": "Matthew Fuentes",
+        "shirtNumber": 35,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_26",
+        "name": "Jayden Rivera",
+        "shirtNumber": 51,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_27",
+        "name": "Xavi Serrano",
+        "shirtNumber": 67,
+        "team": "CDBS",
+        "position": "CM",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      },
+      {
+        "id": "ply_28",
+        "name": "Rowan Limin",
+        "shirtNumber": 99,
+        "team": "CDBS",
+        "position": "CB",
+        "isInjured": false,
+        "isArchived": false,
+        "createdAt": "2026-10-01"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "sess_live_1794820502253",
+        "title": "10m Acceleration Sprint Session",
+        "type": "training",
+        "date": "2026-11-16",
+        "time": "17:15",
+        "location": "Training Pitch",
+        "team": "CDBS",
+        "notes": "Auto-created from Live Pitch-side Timer",
+        "attendance": {
+          "ply_2": "Available",
+          "ply_3": "Available",
+          "ply_4": "Available",
+          "ply_5": "Available",
+          "ply_6": "Available",
+          "ply_7": "Available",
+          "ply_8": "Available",
+          "ply_9": "Available",
+          "ply_10": "Available",
+          "ply_11": "Available",
+          "ply_12": "Available",
+          "ply_13": "Available",
+          "ply_14": "Available",
+          "ply_15": "Available",
+          "ply_16": "Available",
+          "ply_17": "Available",
+          "ply_18": "Available",
+          "ply_19": "Available",
+          "ply_20": "Available",
+          "ply_21": "Available",
+          "ply_22": "Available",
+          "ply_23": "Available",
+          "ply_24": "Available",
+          "ply_25": "Available",
+          "ply_26": "Available",
+          "ply_27": "Available",
+          "ply_28": "Available"
+        },
+        "results": [
+          {
+            "id": "res_live_1794820502253_ply_5_0",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_5",
+            "result": 1.85,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:51.454Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_3_1",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_3",
+            "result": 2.17,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:51.778Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_20_2",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_20",
+            "result": 3.67,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:53.275Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_19_3",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_19",
+            "result": 3.94,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:53.550Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_15_4",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_15",
+            "result": 4.25,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:53.856Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_14_5",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_14",
+            "result": 4.68,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:54.283Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_13_6",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_13",
+            "result": 5.04,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:54.641Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_8_7",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_8",
+            "result": 5.33,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:54.939Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_7_8",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_7",
+            "result": 5.59,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:55.191Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_12_9",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_12",
+            "result": 5.8,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:55.402Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_9_10",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_9",
+            "result": 6.16,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:55.765Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_6_11",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_6",
+            "result": 6.86,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:56.470Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_11_12",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_11",
+            "result": 7.11,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:56.716Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_10_13",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_10",
+            "result": 7.33,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:56.936Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_16_14",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_16",
+            "result": 7.6,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:57.204Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_21_15",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_21",
+            "result": 7.85,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:57.452Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_26_16",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_26",
+            "result": 8.16,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:57.770Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_25_17",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_25",
+            "result": 8.41,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:58.020Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_24_18",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_24",
+            "result": 8.69,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:58.294Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_23_19",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_23",
+            "result": 9.01,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:58.615Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_22_20",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_22",
+            "result": 9.29,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:58.895Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_17_21",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_17",
+            "result": 9.62,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:59.225Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_18_22",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_18",
+            "result": 9.86,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:59.464Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_4_23",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_4",
+            "result": 10.31,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:14:59.921Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          },
+          {
+            "id": "res_live_1794820502253_ply_2_24",
+            "sessionId": "sess_live_1794820502253",
+            "activityId": "act_10m_sprint",
+            "playerId": "ply_2",
+            "result": 10.64,
+            "unit": "seconds",
+            "timestamp": "2026-11-16T09:15:00.250Z",
+            "isPB": true,
+            "targetHit": false,
+            "recordedByCoach": "Obiler"
+          }
+        ],
+        "baseVersion": 1,
+        "updatedAt": "2026-11-16T09:15:02.253Z",
+        "coachName": "Obiler",
+        "coachRole": "Lead Academy Coach"
+      }
+    ],
+    "activities": [
+      {
+        "id": "act_1794820974687_0f2a",
+        "name": "10m Sprint",
+        "category": "Speed & Agility",
+        "unit": "seconds",
+        "winningRule": "lower_is_better",
+        "description": "Optical timing gates 10m linear sprint.",
+        "benchmarks": {
+          "CDBS": {
+            "All Positions": 2
+          }
+        }
+      }
+    ]
+  }
+]

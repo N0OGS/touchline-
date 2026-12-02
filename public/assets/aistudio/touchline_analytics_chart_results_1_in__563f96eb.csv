@@ -1,0 +1,90 @@
+Player_ID,Name,Team,Position,Date,Session_Type,Activity,Result,Unit,Target_Benchmark,Benchmark_Delta,Session_Notes
+,Gabriel Grajo,CDBS,,11/20/26,Training,20m Sprint,2.65,seconds,2,0.65,Jersey #3
+,Gabriel Grajo,CDBS,,11/04/26,Training,20m Sprint,3.08,seconds,2,1.08,Jersey #3
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/20/26,Training,20m Sprint,3.28,seconds,2,1.28,Jersey #9
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/04/26,Training,20m Sprint,3.22,seconds,2,1.22,Jersey #9
+ply_25,Matthew Fuentes,CDBS,CB,11/20/26,Training,20m Sprint,3.41,seconds,2,1.41,Jersey #35
+ply_25,Matthew Fuentes,CDBS,CB,11/04/26,Training,20m Sprint,3.31,seconds,2,1.31,Jersey #35
+ply_15,Elkan Cacayuran,CDBS,CM,11/20/26,Training,20m Sprint,3.46,seconds,2,1.46,Jersey #20
+ply_27,Xavi Serrano,CDBS,CM,11/20/26,Training,20m Sprint,3.48,seconds,2,1.48,Jersey #67
+ply_27,Xavi Serrano,CDBS,CM,11/04/26,Training,20m Sprint,3.59,seconds,2,1.59,Jersey #67
+,Marcus Asinas,CDBS,,11/20/26,Training,20m Sprint,3.49,seconds,2,1.49,Jersey #12
+,Andre Fernandez,CDBS,,11/20/26,Training,20m Sprint,3.66,seconds,2,1.66,Jersey #32
+ply_28,Rowan Limin,CDBS,CB,11/20/26,Training,20m Sprint,3.78,seconds,2,1.78,Jersey #99
+ply_28,Rowan Limin,CDBS,CB,11/04/26,Training,20m Sprint,3.77,seconds,2,1.77,Jersey #99
+ply_21,Kian Cordova,CDBS,CB,11/20/26,Training,20m Sprint,3.8,seconds,2,1.8,Jersey #30
+ply_21,Kian Cordova,CDBS,CB,11/04/26,Training,20m Sprint,3.59,seconds,2,1.59,Jersey #30
+ply_7,Liam Escaño,CDBS,,11/20/26,Training,20m Sprint,3.83,seconds,2,1.83,Jersey #7
+ply_7,Liam Escaño,CDBS,,11/04/26,Training,20m Sprint,3.73,seconds,2,1.73,Jersey #7
+ply_5,Calix Nuñez,CDBS,,11/20/26,Training,20m Sprint,3.85,seconds,2,1.85,Jersey #5
+,Ezekiel Ipac,CDBS,,11/20/26,Training,20m Sprint,3.85,seconds,2,1.85,Jersey #13
+,Ezekiel Ipac,CDBS,,11/04/26,Training,20m Sprint,3.7,seconds,2,1.7,Jersey #13
+ply_22,Johann Cordova,CDBS,CM,11/20/26,Training,20m Sprint,3.95,seconds,2,1.95,Jersey #31
+ply_22,Johann Cordova,CDBS,CM,11/04/26,Training,20m Sprint,3.51,seconds,2,1.51,Jersey #31
+,Grayson Salting,CDBS,,11/20/26,Training,20m Sprint,4.01,seconds,2,2.01,Jersey #34
+,Jonathan Soliman,CDBS,,11/20/26,Training,20m Sprint,4.87,seconds,2,2.87,Jersey #2
+,Jonathan Soliman,CDBS,,11/04/26,Training,20m Sprint,3.31,seconds,2,1.31,Jersey #2
+ply_5,Calix Nuñez,CDBS,,11/20/26,Training,Curve 20m,5.38,seconds,0,5.38,Jersey #5
+,Grayson Salting,CDBS,,11/20/26,Training,Curve 20m,5.47,seconds,0,5.47,Jersey #34
+,Gabriel Grajo,CDBS,,11/20/26,Training,Curve 20m,5.74,seconds,0,5.74,Jersey #3
+,Gabriel Grajo,CDBS,,11/04/26,Training,Curve 20m,6.55,seconds,0,6.55,Jersey #3
+ply_15,Elkan Cacayuran,CDBS,CM,11/20/26,Training,Curve 20m,5.78,seconds,0,5.78,Jersey #20
+ply_27,Xavi Serrano,CDBS,CM,11/20/26,Training,Curve 20m,5.8,seconds,0,5.8,Jersey #67
+ply_27,Xavi Serrano,CDBS,CM,11/04/26,Training,Curve 20m,5.76,seconds,0,5.76,Jersey #67
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/20/26,Training,Curve 20m,5.93,seconds,0,5.93,Jersey #9
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/04/26,Training,Curve 20m,6.21,seconds,0,6.21,Jersey #9 
+,Jonathan Soliman,CDBS,,11/20/26,Training,Curve 20m,5.96,seconds,0,5.96,Jersey #2
+,Jonathan Soliman,CDBS,,11/04/26,Training,Curve 20m,6.28,seconds,0,6.28,Jersey #2
+,Noah Non,CDBS,,11/20/26,Training,Curve 20m,5.96,seconds,0,5.96,Jersey #11
+,Noah Non,CDBS,,11/04/26,Training,Curve 20m,6.85,seconds,0,6.85,Jersey #11
+ply_28,Rowan Limin,CDBS,CB,11/20/26,Training,Curve 20m,5.97,seconds,0,5.97,Jersey #99
+ply_28,Rowan Limin,CDBS,CB,11/04/26,Training,Curve 20m,6.02,seconds,0,6.02,Jersey #99
+ply_25,Matthew Fuentes,CDBS,CB,11/20/26,Training,Curve 20m,6.07,seconds,0,6.07,Jersey #35
+ply_25,Matthew Fuentes,CDBS,CB,11/04/26,Training,Curve 20m,6.38,seconds,0,6.38,Jersey #35
+ply_22,Johann Cordova,CDBS,CM,11/20/26,Training,Curve 20m,6.08,seconds,0,6.08,Jersey #31
+ply_22,Johann Cordova,CDBS,CM,11/04/26,Training,Curve 20m,5.97,seconds,0,5.97,Jersey #31
+ply_7,Liam Escaño,CDBS,,11/20/26,Training,Curve 20m,6.31,seconds,0,6.31,Jersey #7
+ply_7,Liam Escaño,CDBS,,11/04/26,Training,Curve 20m,6.09,seconds,0,6.09,Jersey #7
+,Ezekiel Ipac,CDBS,,11/20/26,Training,Curve 20m,6.85,seconds,0,6.85,Jersey #13
+,Ezekiel Ipac,CDBS,,11/04/26,Training,Curve 20m,6.88,seconds,0,6.88,Jersey #13
+,Andre Fernandez,CDBS,,11/20/26,Training,Curve 20m,7.21,seconds,0,7.21,Jersey #32
+ply_25,Matthew Fuentes,CDBS,CB,11/18/26,Training,Juggling,58,count,0,58,Jersey #35
+ply_25,Matthew Fuentes,CDBS,CB,11/04/26,Training,Juggling,47,count,0,47,Jersey #35
+,Gabriel Grajo,CDBS,,11/18/26,Training,Juggling,43,count,0,43,Jersey #3
+,Gabriel Grajo,CDBS,,11/04/26,Training,Juggling,34,count,0,34,Jersey #3
+,Ezekiel Ipac,CDBS,,11/18/26,Training,Juggling,19,count,0,19,Jersey #13
+,Ezekiel Ipac,CDBS,,11/04/26,Training,Juggling,7,count,0,7,Jersey #13
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/18/26,Training,Juggling,15,count,0,15,Jersey #9
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/04/26,Training,Juggling,13,count,0,13,Jersey #9
+,Grayson Salting,CDBS,,11/18/26,Training,Juggling,12,count,0,12,Jersey #34
+,Kalvine O'coner,CDBS,,11/18/26,Training,Juggling,9,count,0,9,Jersey #14
+ply_9,Eurwyn Tagum,CDBS,CM,11/18/26,Training,Juggling,6,count,0,6,Jersey #10
+ply_9,Eurwyn Tagum,CDBS,CM,11/04/26,Training,Juggling,13,count,0,13,Jersey #10
+ply_15,Elkan Cacayuran,CDBS,CM,11/18/26,Training,Juggling,5,count,0,5,Jersey #20
+,Zsigmund Laguidao,CDBS,,11/18/26,Training,Juggling,4,count,0,4,Jersey #1
+,Josh Cipres,CDBS,,11/18/26,Training,Juggling,4,count,0,4,Jersey #21
+,Josh Cipres,CDBS,,11/04/26,Training,Juggling,13,count,0,13,Jersey #21
+,Gavin Salting,CDBS,,11/18/26,Training,Juggling,3,count,0,3,Jersey #23
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/17/26,Training,20m Beep Test,1005,level-shuttle,0,1005,Jersey #9
+ply_8,Nathan Ayon-Ayon,CDBS,ST,11/6/26,Training,20m Beep Test,1003,level-shuttle,0,1003,Jersey #9
+ply_5,Calix Nuñez,CDBS,,11/17/26,Training,20m Beep Test,909,level-shuttle,0,909,Jersey #5
+,Jacob Leyco,CDBS,,11/17/26,Training,20m Beep Test,901,level-shuttle,0,901,Jersey #22
+,Grayson Salting,CDBS,,11/17/26,Training,20m Beep Test,803,level-shuttle,0,803,Jersey #34
+,Grayson Salting,CDBS,,11/6/26,Training,20m Beep Test,903,level-shuttle,0,903,Jersey #34
+,Jonathan Soliman,CDBS,,11/17/26,Training,20m Beep Test,802,level-shuttle,0,802,Jersey #2
+,Gavin Salting,CDBS,,11/17/26,Training,20m Beep Test,802,level-shuttle,0,802,Jersey #23
+,Gavin Salting,CDBS,,11/6/26,Training,20m Beep Test,508,level-shuttle,0,508,Jersey #23
+,Zsigmund Laguidao,CDBS,,11/17/26,Training,20m Beep Test,710,level-shuttle,0,710,Jersey #1
+,Zsigmund Laguidao,CDBS,,11/6/26,Training,20m Beep Test,903,level-shuttle,0,903,Jersey #1
+ply_28,Rowan Limin,CDBS,CB,11/17/26,Training,20m Beep Test,703,level-shuttle,0,703,Jersey #99
+ply_28,Rowan Limin,CDBS,CB,11/6/26,Training,20m Beep Test,702,level-shuttle,0,702,Jersey #99
+ply_9,Eurwyn Tagum,CDBS,CM,11/17/26,Training,20m Beep Test,701,level-shuttle,0,701,Jersey #10
+ply_9,Eurwyn Tagum,CDBS,CM,11/6/26,Training,20m Beep Test,903,level-shuttle,0,903,Jersey #10
+,Gabriel Grajo,CDBS,,11/17/26,Training,20m Beep Test,605,level-shuttle,0,605,Jersey #3
+,Gabriel Grajo,CDBS,,11/6/26,Training,20m Beep Test,902,level-shuttle,0,902,Jersey #3
+,Josh Cipres,CDBS,,11/17/26,Training,20m Beep Test,505,level-shuttle,0,505,Jersey #21
+ply_27,Xavi Serrano,CDBS,CM,11/17/26,Training,20m Beep Test,503,level-shuttle,0,503,Jersey #67
+ply_27,Xavi Serrano,CDBS,CM,11/6/26,Training,20m Beep Test,805,level-shuttle,0,805,Jersey #67
+ply_25,Matthew Fuentes,CDBS,CB,11/17/26,Training,20m Beep Test,408,level-shuttle,0,408,Jersey #35
+,Noah Non,CDBS,,11/17/26,Training,20m Beep Test,405,level-shuttle,0,405,Jersey #11
+,Noah Non,CDBS,,11/6/26,Training,20m Beep Test,604,level-shuttle,0,604,Jersey #11
